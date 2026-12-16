@@ -1,0 +1,9 @@
+# Local database connection
+db.php
+
+# Environment and secret files
+.env
+
+# Temporary files
+*.log
+*.tmp
