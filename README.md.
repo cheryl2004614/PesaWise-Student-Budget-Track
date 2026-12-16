@@ -1,0 +1,46 @@
+# PesaWise – Student Budget Tracker
+
+## Project Overview
+PesaWise is a web-based student budget tracking system designed to help students manage their finances, monitor spending, plan monthly budgets and achieve savings goals.
+
+## Problem Statement
+Many students struggle to manage their money because they do not consistently record their income and expenses. This can lead to overspending and poor financial planning.
+
+PesaWise provides a simple platform for tracking financial activities and making better budgeting decisions.
+
+## Objectives
+- Record and monitor student income.
+- Track expenses by category.
+- Set and monitor monthly budgets.
+- Create and manage savings goals.
+- Generate financial reports and summaries.
+
+## Technologies Used
+- HTML – Web page structure.
+- CSS – Styling and responsive design.
+- JavaScript – Client-side validation and interactivity.
+- PHP – Server-side processing.
+- MySQL – Database management.
+- XAMPP – Local development environment.
+
+## Main Features
+1. Student registration and login.
+2. Financial dashboard.
+3. Income management.
+4. Expense management.
+5. Monthly budget tracking.
+6. Savings goals.
+7. Financial reports and charts.
+
+## Installation and Setup
+1. Install XAMPP.
+2. Copy the project folder into `C:\xampp\htdocs\`.
+3. Start Apache and MySQL.
+4. Open phpMyAdmin.
+5. Create a database named `pesawise_db`.
+6. Import the supplied `pesawise_db.sql` database file.
+7. Configure your local database connection in `db.php` using the provided `db.example.php` as a guide.
+8. Open `http://localhost/pesawise/` in your browser.
+
+## Developer
+Developed as a student academic project.
